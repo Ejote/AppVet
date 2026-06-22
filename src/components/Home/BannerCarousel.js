@@ -30,10 +30,8 @@ export default function BannerCarousel({ data }) {
         imageStyle={styles.backgroundImageStyle}
       >
         <LinearGradient
-          colors={[
-            LightAnimalitos.colors.primary,       
-            LightAnimalitos.colors.primary,       
-            'rgba(0, 144, 211, 0.09)',             
+          colors={[                
+            'rgba(3, 90, 131, 0.66)',             
             'rgba(0, 143, 211, 0.0)'              
           ]}
           start={{ x: 0, y: 0 }}                  
