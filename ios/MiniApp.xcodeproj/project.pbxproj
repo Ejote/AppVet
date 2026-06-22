@@ -11,6 +11,36 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		9DFE0B76D4F34EAC97131BE1 /* GothamRounded-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 75B7E1DAEA9B4242A0D484F3 /* GothamRounded-Bold.otf */; };
+		498ED477D173456A98F4272B /* GothamRounded-BoldItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3B71FF88C042417AB34B38CC /* GothamRounded-BoldItalic.otf */; };
+		20CE59250BA14317A1CFCF37 /* GothamRounded-Book.otf in Resources */ = {isa = PBXBuildFile; fileRef = AEE4DFEA706A40AA83D52169 /* GothamRounded-Book.otf */; };
+		3873DFC45A8D454293F6F8BD /* GothamRounded-BookItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = B4067454934D436D954F8FD3 /* GothamRounded-BookItalic.otf */; };
+		05B5EA9149E84F288AA96176 /* GothamRounded-Light.otf in Resources */ = {isa = PBXBuildFile; fileRef = 8854CCD289084849BF52E595 /* GothamRounded-Light.otf */; };
+		4315FCA5B9CF4229BA501A81 /* GothamRounded-LightItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = B8A7F4E5FF1B4A23BF283964 /* GothamRounded-LightItalic.otf */; };
+		F375CD192C0C4871BA64584E /* GothamRounded-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = BAF4126B989E40C58EB3BACA /* GothamRounded-Medium.otf */; };
+		5D92891395784CC1A8BB4E38 /* GothamRounded-MediumItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = F9B159ABE30A4DC3A2BF84BD /* GothamRounded-MediumItalic.otf */; };
+		DEF2796905344DCA84BE2A56 /* GothamRoundedBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A99597254914D5EA92305B0 /* GothamRoundedBold.ttf */; };
+		2A75E73CECCD4F5992B2CEFA /* GothamRoundedBook.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F0CBCFB84DFC4E4AB19CC9E5 /* GothamRoundedBook.ttf */; };
+		B0D549AA6A6A4C1CBE9E885D /* GothamRoundedLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8731E12F02349668E9B907B /* GothamRoundedLight.ttf */; };
+		51706B6B68F34A68A1BC210D /* GothamRoundedMedium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ACDF459176D6405A9425FECB /* GothamRoundedMedium.ttf */; };
+		271229E795604F6C8AB6D30D /* Raleway-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2FC3D14CF3A94304B9A6FD02 /* Raleway-Black.ttf */; };
+		B336BC1C6BB2482B9812692F /* Raleway-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 59DB3FDBFA41459C95D7FA46 /* Raleway-BlackItalic.ttf */; };
+		8E43D2A2298C42609BA80293 /* Raleway-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B5BB071E8AA14C0CADCF5204 /* Raleway-Bold.ttf */; };
+		8FF2312056114501A79B8EA5 /* Raleway-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9FE3C5770E0D475AA02DE27A /* Raleway-BoldItalic.ttf */; };
+		E1F7CA5E8E5D4AFDADDFE5AA /* Raleway-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D6B4D5F346F04BF4A5FF4B07 /* Raleway-ExtraBold.ttf */; };
+		C6F2577A9F914C239AF7368F /* Raleway-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3578BC3B3BB0409E937FBBD9 /* Raleway-ExtraBoldItalic.ttf */; };
+		1F32ECE99FC14EB1BE9DC738 /* Raleway-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5A99FE3A0DB248DE9064E58A /* Raleway-ExtraLight.ttf */; };
+		FD5729392DBC4FE49CDE11E5 /* Raleway-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A0855F1AF53A4BE68D5991AB /* Raleway-ExtraLightItalic.ttf */; };
+		95D4640A3226421DB9EB2077 /* Raleway-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5FD3A14FF31143FDB328289D /* Raleway-Italic.ttf */; };
+		9F81CC3DC9524ABDA30AAE33 /* Raleway-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A72354159FD4162BEAC879F /* Raleway-Light.ttf */; };
+		F6533924EF6142FEBA183F9E /* Raleway-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C97182851D904EC0842CD1DD /* Raleway-LightItalic.ttf */; };
+		7EF6FEA53598477D82C44C26 /* Raleway-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D19D1FE247E041F8A540AD0A /* Raleway-Medium.ttf */; };
+		92C6433C9FD948219A2770CA /* Raleway-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 06E6AD5FC0CA484A9FF4AC72 /* Raleway-MediumItalic.ttf */; };
+		37178C1EE41B48F9A691C5BB /* Raleway-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9E3F60E9BEB842AB8DC24E88 /* Raleway-Regular.ttf */; };
+		2AD84D2E59DA40F6AF1B3BDE /* Raleway-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BA6315E734274C2C94E3C885 /* Raleway-SemiBold.ttf */; };
+		8B2AAA80CB384C83BF079ADF /* Raleway-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 03FE8B12922F43A28892A21B /* Raleway-SemiBoldItalic.ttf */; };
+		3FE817C5C13A4423BD9DF9DC /* Raleway-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 12DB795D9C7343F585223F2A /* Raleway-Thin.ttf */; };
+		1A4662C589FF430F882094B6 /* Raleway-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 66E2442288CE45EE875D0643 /* Raleway-ThinItalic.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +54,36 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = MiniApp/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = MiniApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		75B7E1DAEA9B4242A0D484F3 /* GothamRounded-Bold.otf */ = {isa = PBXFileReference; name = "GothamRounded-Bold.otf"; path = "../src/assets/fonts/GothamRounded-Bold.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3B71FF88C042417AB34B38CC /* GothamRounded-BoldItalic.otf */ = {isa = PBXFileReference; name = "GothamRounded-BoldItalic.otf"; path = "../src/assets/fonts/GothamRounded-BoldItalic.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		AEE4DFEA706A40AA83D52169 /* GothamRounded-Book.otf */ = {isa = PBXFileReference; name = "GothamRounded-Book.otf"; path = "../src/assets/fonts/GothamRounded-Book.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B4067454934D436D954F8FD3 /* GothamRounded-BookItalic.otf */ = {isa = PBXFileReference; name = "GothamRounded-BookItalic.otf"; path = "../src/assets/fonts/GothamRounded-BookItalic.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8854CCD289084849BF52E595 /* GothamRounded-Light.otf */ = {isa = PBXFileReference; name = "GothamRounded-Light.otf"; path = "../src/assets/fonts/GothamRounded-Light.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B8A7F4E5FF1B4A23BF283964 /* GothamRounded-LightItalic.otf */ = {isa = PBXFileReference; name = "GothamRounded-LightItalic.otf"; path = "../src/assets/fonts/GothamRounded-LightItalic.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BAF4126B989E40C58EB3BACA /* GothamRounded-Medium.otf */ = {isa = PBXFileReference; name = "GothamRounded-Medium.otf"; path = "../src/assets/fonts/GothamRounded-Medium.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F9B159ABE30A4DC3A2BF84BD /* GothamRounded-MediumItalic.otf */ = {isa = PBXFileReference; name = "GothamRounded-MediumItalic.otf"; path = "../src/assets/fonts/GothamRounded-MediumItalic.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7A99597254914D5EA92305B0 /* GothamRoundedBold.ttf */ = {isa = PBXFileReference; name = "GothamRoundedBold.ttf"; path = "../src/assets/fonts/GothamRoundedBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F0CBCFB84DFC4E4AB19CC9E5 /* GothamRoundedBook.ttf */ = {isa = PBXFileReference; name = "GothamRoundedBook.ttf"; path = "../src/assets/fonts/GothamRoundedBook.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B8731E12F02349668E9B907B /* GothamRoundedLight.ttf */ = {isa = PBXFileReference; name = "GothamRoundedLight.ttf"; path = "../src/assets/fonts/GothamRoundedLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ACDF459176D6405A9425FECB /* GothamRoundedMedium.ttf */ = {isa = PBXFileReference; name = "GothamRoundedMedium.ttf"; path = "../src/assets/fonts/GothamRoundedMedium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2FC3D14CF3A94304B9A6FD02 /* Raleway-Black.ttf */ = {isa = PBXFileReference; name = "Raleway-Black.ttf"; path = "../src/assets/fonts/Raleway-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		59DB3FDBFA41459C95D7FA46 /* Raleway-BlackItalic.ttf */ = {isa = PBXFileReference; name = "Raleway-BlackItalic.ttf"; path = "../src/assets/fonts/Raleway-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B5BB071E8AA14C0CADCF5204 /* Raleway-Bold.ttf */ = {isa = PBXFileReference; name = "Raleway-Bold.ttf"; path = "../src/assets/fonts/Raleway-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9FE3C5770E0D475AA02DE27A /* Raleway-BoldItalic.ttf */ = {isa = PBXFileReference; name = "Raleway-BoldItalic.ttf"; path = "../src/assets/fonts/Raleway-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D6B4D5F346F04BF4A5FF4B07 /* Raleway-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Raleway-ExtraBold.ttf"; path = "../src/assets/fonts/Raleway-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3578BC3B3BB0409E937FBBD9 /* Raleway-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "Raleway-ExtraBoldItalic.ttf"; path = "../src/assets/fonts/Raleway-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5A99FE3A0DB248DE9064E58A /* Raleway-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Raleway-ExtraLight.ttf"; path = "../src/assets/fonts/Raleway-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A0855F1AF53A4BE68D5991AB /* Raleway-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "Raleway-ExtraLightItalic.ttf"; path = "../src/assets/fonts/Raleway-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5FD3A14FF31143FDB328289D /* Raleway-Italic.ttf */ = {isa = PBXFileReference; name = "Raleway-Italic.ttf"; path = "../src/assets/fonts/Raleway-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7A72354159FD4162BEAC879F /* Raleway-Light.ttf */ = {isa = PBXFileReference; name = "Raleway-Light.ttf"; path = "../src/assets/fonts/Raleway-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C97182851D904EC0842CD1DD /* Raleway-LightItalic.ttf */ = {isa = PBXFileReference; name = "Raleway-LightItalic.ttf"; path = "../src/assets/fonts/Raleway-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D19D1FE247E041F8A540AD0A /* Raleway-Medium.ttf */ = {isa = PBXFileReference; name = "Raleway-Medium.ttf"; path = "../src/assets/fonts/Raleway-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		06E6AD5FC0CA484A9FF4AC72 /* Raleway-MediumItalic.ttf */ = {isa = PBXFileReference; name = "Raleway-MediumItalic.ttf"; path = "../src/assets/fonts/Raleway-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9E3F60E9BEB842AB8DC24E88 /* Raleway-Regular.ttf */ = {isa = PBXFileReference; name = "Raleway-Regular.ttf"; path = "../src/assets/fonts/Raleway-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BA6315E734274C2C94E3C885 /* Raleway-SemiBold.ttf */ = {isa = PBXFileReference; name = "Raleway-SemiBold.ttf"; path = "../src/assets/fonts/Raleway-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		03FE8B12922F43A28892A21B /* Raleway-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "Raleway-SemiBoldItalic.ttf"; path = "../src/assets/fonts/Raleway-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		12DB795D9C7343F585223F2A /* Raleway-Thin.ttf */ = {isa = PBXFileReference; name = "Raleway-Thin.ttf"; path = "../src/assets/fonts/Raleway-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		66E2442288CE45EE875D0643 /* Raleway-ThinItalic.ttf */ = {isa = PBXFileReference; name = "Raleway-ThinItalic.ttf"; path = "../src/assets/fonts/Raleway-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +134,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				B6866186AD654188AB109E76 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +157,44 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		B6866186AD654188AB109E76 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				75B7E1DAEA9B4242A0D484F3 /* GothamRounded-Bold.otf */,
+				3B71FF88C042417AB34B38CC /* GothamRounded-BoldItalic.otf */,
+				AEE4DFEA706A40AA83D52169 /* GothamRounded-Book.otf */,
+				B4067454934D436D954F8FD3 /* GothamRounded-BookItalic.otf */,
+				8854CCD289084849BF52E595 /* GothamRounded-Light.otf */,
+				B8A7F4E5FF1B4A23BF283964 /* GothamRounded-LightItalic.otf */,
+				BAF4126B989E40C58EB3BACA /* GothamRounded-Medium.otf */,
+				F9B159ABE30A4DC3A2BF84BD /* GothamRounded-MediumItalic.otf */,
+				7A99597254914D5EA92305B0 /* GothamRoundedBold.ttf */,
+				F0CBCFB84DFC4E4AB19CC9E5 /* GothamRoundedBook.ttf */,
+				B8731E12F02349668E9B907B /* GothamRoundedLight.ttf */,
+				ACDF459176D6405A9425FECB /* GothamRoundedMedium.ttf */,
+				2FC3D14CF3A94304B9A6FD02 /* Raleway-Black.ttf */,
+				59DB3FDBFA41459C95D7FA46 /* Raleway-BlackItalic.ttf */,
+				B5BB071E8AA14C0CADCF5204 /* Raleway-Bold.ttf */,
+				9FE3C5770E0D475AA02DE27A /* Raleway-BoldItalic.ttf */,
+				D6B4D5F346F04BF4A5FF4B07 /* Raleway-ExtraBold.ttf */,
+				3578BC3B3BB0409E937FBBD9 /* Raleway-ExtraBoldItalic.ttf */,
+				5A99FE3A0DB248DE9064E58A /* Raleway-ExtraLight.ttf */,
+				A0855F1AF53A4BE68D5991AB /* Raleway-ExtraLightItalic.ttf */,
+				5FD3A14FF31143FDB328289D /* Raleway-Italic.ttf */,
+				7A72354159FD4162BEAC879F /* Raleway-Light.ttf */,
+				C97182851D904EC0842CD1DD /* Raleway-LightItalic.ttf */,
+				D19D1FE247E041F8A540AD0A /* Raleway-Medium.ttf */,
+				06E6AD5FC0CA484A9FF4AC72 /* Raleway-MediumItalic.ttf */,
+				9E3F60E9BEB842AB8DC24E88 /* Raleway-Regular.ttf */,
+				BA6315E734274C2C94E3C885 /* Raleway-SemiBold.ttf */,
+				03FE8B12922F43A28892A21B /* Raleway-SemiBoldItalic.ttf */,
+				12DB795D9C7343F585223F2A /* Raleway-Thin.ttf */,
+				66E2442288CE45EE875D0643 /* Raleway-ThinItalic.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +258,36 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				9DFE0B76D4F34EAC97131BE1 /* GothamRounded-Bold.otf in Resources */,
+				498ED477D173456A98F4272B /* GothamRounded-BoldItalic.otf in Resources */,
+				20CE59250BA14317A1CFCF37 /* GothamRounded-Book.otf in Resources */,
+				3873DFC45A8D454293F6F8BD /* GothamRounded-BookItalic.otf in Resources */,
+				05B5EA9149E84F288AA96176 /* GothamRounded-Light.otf in Resources */,
+				4315FCA5B9CF4229BA501A81 /* GothamRounded-LightItalic.otf in Resources */,
+				F375CD192C0C4871BA64584E /* GothamRounded-Medium.otf in Resources */,
+				5D92891395784CC1A8BB4E38 /* GothamRounded-MediumItalic.otf in Resources */,
+				DEF2796905344DCA84BE2A56 /* GothamRoundedBold.ttf in Resources */,
+				2A75E73CECCD4F5992B2CEFA /* GothamRoundedBook.ttf in Resources */,
+				B0D549AA6A6A4C1CBE9E885D /* GothamRoundedLight.ttf in Resources */,
+				51706B6B68F34A68A1BC210D /* GothamRoundedMedium.ttf in Resources */,
+				271229E795604F6C8AB6D30D /* Raleway-Black.ttf in Resources */,
+				B336BC1C6BB2482B9812692F /* Raleway-BlackItalic.ttf in Resources */,
+				8E43D2A2298C42609BA80293 /* Raleway-Bold.ttf in Resources */,
+				8FF2312056114501A79B8EA5 /* Raleway-BoldItalic.ttf in Resources */,
+				E1F7CA5E8E5D4AFDADDFE5AA /* Raleway-ExtraBold.ttf in Resources */,
+				C6F2577A9F914C239AF7368F /* Raleway-ExtraBoldItalic.ttf in Resources */,
+				1F32ECE99FC14EB1BE9DC738 /* Raleway-ExtraLight.ttf in Resources */,
+				FD5729392DBC4FE49CDE11E5 /* Raleway-ExtraLightItalic.ttf in Resources */,
+				95D4640A3226421DB9EB2077 /* Raleway-Italic.ttf in Resources */,
+				9F81CC3DC9524ABDA30AAE33 /* Raleway-Light.ttf in Resources */,
+				F6533924EF6142FEBA183F9E /* Raleway-LightItalic.ttf in Resources */,
+				7EF6FEA53598477D82C44C26 /* Raleway-Medium.ttf in Resources */,
+				92C6433C9FD948219A2770CA /* Raleway-MediumItalic.ttf in Resources */,
+				37178C1EE41B48F9A691C5BB /* Raleway-Regular.ttf in Resources */,
+				2AD84D2E59DA40F6AF1B3BDE /* Raleway-SemiBold.ttf in Resources */,
+				8B2AAA80CB384C83BF079ADF /* Raleway-SemiBoldItalic.ttf in Resources */,
+				3FE817C5C13A4423BD9DF9DC /* Raleway-Thin.ttf in Resources */,
+				1A4662C589FF430F882094B6 /* Raleway-ThinItalic.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
