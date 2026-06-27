@@ -30,51 +30,53 @@ export default function Home() {
   ];
 
   const listaMembresias = [
-    {
-      id: '1',
-      petName: 'Giacomino, guardían de las galaxias y el hiperespacio',
-      membershipName: 'Grooming',
-      type: 'grooming',
-      validUntil: '08/29',
-      folio: '00001',
-    },
-    {
-      id: '2',
-      petName: 'Pimpy',
-      membershipName: 'Estudios',
-      type: 'citas',
-      validUntil: '08/29',
-      folio: '0001',
-    },
-    {
-      id: '3',
-      petName: 'Pimpy',
-      membershipName: 'Tomografía',
-      type: 'estudios',
-      validUntil: '08/27',
-      folio: '0002',
-    },
+   {
+    id: '1',
+    petName: 'Giacomino, guardían de las galaxias y el hiperespacio',
+    membershipName: 'Grooming Felino',
+    type: 'grooming',
+    benefitText: '1 Estética Gratis disponible',
+    footerText: 'Corte de uñas + baño premium',
+  },
+  {
+    id: '2',
+    petName: 'Pimpy',
+    membershipName: 'Estudios Clínicos',
+    type: 'citas',
+    benefitText: '1 Checkup anual activo',
+    footerText: 'Descuento del 15% en laboratorio',
+  },
+  {
+    id: '3',
+    petName: 'Pimpy',
+    membershipName: 'Plan Dental',
+    type: 'estudios',
+    benefitText: 'Limpieza dental al 50%',
+    footerText: 'Vence en: 08/27',
+  },
   ];
 
   const listaMascotas = [
-    {
-      id: '1',
-      name: 'Giacomino, guardían de las galaxias y el hiperespacio',
-      breed: 'Gato Doméstico',
-      gender: 'Macho',
-      age: '1 año, 2 meses',
-      weight: '4.5 Kg',
-      imageSource: require('../assets/images/home/gato.jpg'),
-    },
-    {
-      id: '2',
-      name: 'Pimpy',
-      breed: 'Golden Retriever',
-      gender: 'Macho',
-      age: '10 años',
-      weight: '24.5 Kg',
-      imageSource: require('../assets/images/home/perro.jpg'),
-    },
+   {
+    id: '1',
+    name: 'Giacomino, guardían de las galaxias y el hiperespacio',
+    breed: 'Gato Doméstico',
+    statusLabel: 'Resultados clínicos',
+    statusValue: 'Análisis listos',
+    statusColor: LightAnimalitos.colors.grid.estudios,
+    statusType: 'success',
+    imageSource: require('../assets/images/home/gato.jpg'),
+  },
+  {
+    id: '2',
+    name: 'Pimpy',
+    breed: 'Golden Retriever',
+    statusLabel: 'Próxima cita',
+    statusValue: 'Mañana, 10:00 AM',
+    statusColor: LightAnimalitos.colors.primary,
+    statusType: 'info',
+    imageSource: require('../assets/images/home/perro.jpg'),
+  },
   ];
 
   return (

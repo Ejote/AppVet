@@ -3,40 +3,35 @@ import { StyleSheet, Text, View, FlatList, Dimensions, Image } from 'react-nativ
 import { LightAnimalitos } from '../../themes/light';
 
 const { width } = Dimensions.get('window');
-const CARD_WIDTH = width * 0.65;
+const CARD_WIDTH = width * 0.75; 
 
-export default function MembershipCarousel({ data }) {
-  
+export default function MembresiaCard({ data }) {
   
   const renderItem = ({ item }) => {
-    
-    const borderColor = LightAnimalitos.colors.grid[item.type] || LightAnimalitos.colors.border;
+    const brandColor = LightAnimalitos.colors.grid[item.type] || LightAnimalitos.colors.border;
 
     return (
-      <View style={[styles.cardContainer, { borderColor: borderColor }]}>
-        
+      <View style={[styles.cardContainer, { borderColor: brandColor }]}>
         
         <View style={styles.topRow}>
-          <Text style={styles.petName} numberOfLines={3}>
-            {item.petName}
-          </Text>
+          <View style={styles.nameBlock}>
+            <Text style={styles.petName} numberOfLines={1}>{item.petName}</Text>
+            <Text style={styles.membershipName}>{item.membershipName}</Text>
+          </View>
           <Image 
-            source={require('../../assets/images/logos/isotipo.png')}
-            style={styles.logoCircle}
+            source={require('../../assets/images/logos/isotipo.png')} 
+            style={styles.logoStyle}
           />
         </View>
 
-       
-        <View style={styles.membershipTypeContainer}>
-          <Text style={styles.membershipTypeText}>
-            Membresía {item.membershipName}
+        <View style={[styles.benefitBadge, { backgroundColor: brandColor }]}>
+          <Text style={styles.benefitText} numberOfLines={1}>
+            {item.benefitText}
           </Text>
         </View>
 
-       
         <View style={styles.bottomRow}>
-          <Text style={styles.footerText}>Valido hasta: {item.validUntil}</Text>
-          <Text style={styles.footerText}>Folio: {item.folio}</Text>
+          <Text style={styles.footerText} numberOfLines={1}>{item.footerText}</Text>
         </View>
 
       </View>
@@ -61,20 +56,16 @@ export default function MembershipCarousel({ data }) {
 }
 
 const styles = StyleSheet.create({
-  container: {
-    marginVertical: LightAnimalitos.spacing.small,
-  },
-  listContainer: {
-    paddingHorizontal: LightAnimalitos.spacing.large,
-  },
+  container: { marginVertical: LightAnimalitos.spacing.small },
+  listContainer: { paddingHorizontal: LightAnimalitos.spacing.large },
   cardContainer: {
     width: CARD_WIDTH,
-    height: 170,
-    backgroundColor: '#FFFFFF',
-    borderWidth: 3,
+    height: 155,
+    backgroundColor: LightAnimalitos.colors.background,
+    borderWidth: 2,
     borderRadius: LightAnimalitos.roundness.medium,
     marginRight: 16,
-    padding: LightAnimalitos.spacing.medium,
+    padding: 12,
     justifyContent: 'space-between',
     elevation: 3,
   },
@@ -83,36 +74,40 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'flex-start',
   },
+  nameBlock: { flex: 1, paddingRight: 8 },
   petName: {
+    fontFamily: LightAnimalitos.fonts.subtitles,
+    fontSize: 12,
+    color: LightAnimalitos.colors.text,
+  },
+  membershipName: {
     fontFamily: LightAnimalitos.fonts.titles,
     fontSize: 16,
     color: '#000000',
-    flex: 1,
-    paddingRight: 10,
-    lineHeight: 20,
+    marginTop: 2,
   },
-  logoCircle: {
-    width: 50,
-    height: 50,
-    resizeMode: 'contain',
+  logoStyle: { width: 40, height: 40, resizeMode: 'contain' },
+  
+  benefitBadge: {
+    paddingVertical: 8,
+    paddingHorizontal: 12,
+    borderRadius: 8,
+    marginVertical: 4,
   },
-  membershipTypeContainer: {
-    alignItems: 'flex-end',
-    width: '100%',
-  },
-  membershipTypeText: {
+  benefitText: {
     fontFamily: LightAnimalitos.fonts.titles,
-    fontSize: 16,
-    color: '#000000',
+    fontSize: 13,
+    color: '#FFFFFF',
+    textAlign: 'center',
   },
   bottomRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
+    borderTopWidth: 1,
+    borderTopColor: '#F1F5F9',
+    paddingTop: 6,
   },
   footerText: {
     fontFamily: LightAnimalitos.fonts.body,
-    fontSize: 12,
-    color: '#333333',
+    fontSize: 11,
+    color: '#64748B',
   },
 });

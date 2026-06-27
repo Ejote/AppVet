@@ -3,39 +3,28 @@ import { StyleSheet, Text, View, FlatList, Dimensions, Image } from 'react-nativ
 import { LightAnimalitos } from '../../themes/light';
 
 const { width } = Dimensions.get('window');
-
 const CARD_WIDTH = width * 0.52; 
 
-export default function PetCarousel({ data }) {
+export default function PetCard({ data }) {
   
   const renderItem = ({ item }) => (
     <View style={styles.cardContainer}>
-      
       <Image source={item.imageSource} style={styles.petImage} />
 
-      
       <View style={styles.infoContainer}>
-        
-        
-        <Text style={styles.petName} numberOfLines={3}>
-          {item.name}
-        </Text>
+        <Text style={styles.petName} >{item.name}</Text>
+        <Text style={styles.petBreed}>{item.breed}</Text>
 
         
-        <View style={styles.detailsGrid}>
-          
-          
-          <View style={styles.gridRow}>
-            <Text style={styles.detailText} numberOfLines={1}>{item.breed}</Text>
-            <Text style={[styles.detailText, styles.textRight]} numberOfLines={1}>{item.gender}</Text>
+        <View style={styles.statusBox}>
+          <Text style={styles.statusLabel}>{item.statusLabel}</Text>
+          <View style={[styles.badge, { backgroundColor: item.statusColor + '15' }]}> 
+            
+            <View style={[styles.dotIndicator, { backgroundColor: item.statusColor }]} />
+            <Text style={[styles.statusValue, { color: item.statusColor }]} numberOfLines={1}>
+              {item.statusValue}
+            </Text>
           </View>
-
-          
-          <View style={styles.gridRow}>
-            <Text style={styles.detailText} numberOfLines={1}>{item.age}</Text>
-            <Text style={[styles.detailText, styles.textRight]} numberOfLines={1}>{item.weight}</Text>
-          </View>
-
         </View>
 
       </View>
@@ -60,54 +49,60 @@ export default function PetCarousel({ data }) {
 }
 
 const styles = StyleSheet.create({
-  container: {
-    marginVertical: LightAnimalitos.spacing.small,
-  },
-  listContainer: {
-    paddingHorizontal: LightAnimalitos.spacing.large,
-  },
+  container: { marginVertical: LightAnimalitos.spacing.small },
+  listContainer: { paddingHorizontal: LightAnimalitos.spacing.large },
   cardContainer: {
     width: CARD_WIDTH,
     backgroundColor: '#FFFFFF',
     borderRadius: LightAnimalitos.roundness.medium,
     marginRight: 16,
-    borderWidth: 1.5,
+    borderWidth: 1,
     borderColor: LightAnimalitos.colors.text,
     overflow: 'hidden',
     elevation: 3,
   },
-  petImage: {
-    width: '100%',
-    height: 130, 
-    resizeMode: 'cover',
-  },
-  infoContainer: {
-    padding: LightAnimalitos.spacing.medium,
-    flex: 1,
-    justifyContent: 'space-between',
-  },
+  petImage: { width: '100%', height: 120, resizeMode: 'cover' },
+  infoContainer: { padding: 12, flex: 1, justifyContent: 'space-between' },
   petName: {
     fontFamily: LightAnimalitos.fonts.titles,
     fontSize: 16,
     color: '#000000',
-    lineHeight: 20,
-    marginBottom: 12,
   },
-  detailsGrid: {
-    marginTop: 'auto',
-  },
-  gridRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    marginBottom: 6,
-  },
-  detailText: {
+  petBreed: {
     fontFamily: LightAnimalitos.fonts.body,
-    fontSize: 11,
-    color: LightAnimalitos.colors.textSecondary,
-    flex: 1,
+    fontSize: 12,
+    color: '#94A3B8',
+    marginBottom: 8,
   },
-  textRight: {
-    textAlign: 'right',
+  statusBox: {
+    marginTop: 'auto',
+    borderTopWidth: 1,
+    borderTopColor: '#F1F5F9',
+    paddingTop: 8,
+  },
+  statusLabel: {
+    fontFamily: LightAnimalitos.fonts.body,
+    fontSize: 10,
+    color: '#64748B',
+    textTransform: 'uppercase',
+    marginBottom: 4,
+  },
+  badge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingVertical: 6,
+    paddingHorizontal: 8,
+    borderRadius: 6,
+  },
+  dotIndicator: {
+    width: 6,
+    height: 6,
+    borderRadius: 3,
+    marginRight: 6,
+  },
+  statusValue: {
+    fontFamily: LightAnimalitos.fonts.titles,
+    fontSize: 12,
+    flex: 1,
   },
 });

@@ -1,100 +1,114 @@
-import React from 'react';
-import { StyleSheet, View, Text, Image } from 'react-native';
+import React, { useState } from 'react';
+import { StyleSheet, View, Text, Image, TouchableOpacity} from 'react-native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { LightAnimalitos } from '../themes/light';
 
 import Home from '../views/Home';
+import PetSelectModal from '../components/Home/PetSelectModal';
 
 const CitasScreen = () => <View style={styles.center}><Text>Calendario de Citas</Text></View>;
 const ActionScreenPlaceholder = () => null;
 const PagosScreen = () => <View style={styles.center}><Text>Recibos de Pagos</Text></View>;
-const PerfilScreen = () => <View style={styles.center}><Text>Mi Perfil</Text></View>;
+const PerfilScreen = () => <View style={styles.center}><Text style={styles.titleEmergency}>¿Tienes una emergencia? Llámanos</Text></View>;
 
 const Tab = createBottomTabNavigator();
 
 export default function MainNav() {
+ const [modalVisible, setModalVisible] = useState(false);
+
   return (
-    <Tab.Navigator
-      screenOptions={{
-        headerShown: false,
-        tabBarShowLabel: true,
-        tabBarActiveTintColor: LightAnimalitos.colors.primary,
-        tabBarInactiveTintColor: '#94A3B8',
-        tabBarStyle: styles.tabBar,
-        tabBarLabelStyle: styles.tabBarLabel,
-      }}
-    >
-      <Tab.Screen 
-        name="Inicio" 
-        component={Home} 
-        options={{
-          tabBarIcon: ({ focused, color, size }) => (
-            <Image 
-              source={require('../assets/images/icons/home.png')} 
-              style={[styles.iconStyle, { tintColor: color }]}
-            />
-          )
+    <View style={{ flex: 1 }}>
+      <Tab.Navigator
+        screenOptions={{
+          headerShown: false,
+          tabBarShowLabel: true,
+          tabBarActiveTintColor: LightAnimalitos.colors.primary,
+          tabBarInactiveTintColor: '#94A3B8',
+          tabBarStyle: styles.tabBar,
+          tabBarLabelStyle: styles.tabBarLabel,
         }}
-      />
+      >
+        <Tab.Screen 
+          name="Inicio" 
+          component={Home} 
+          options={{
+            tabBarIcon: ({ focused, color, size }) => (
+              <Image 
+                source={require('../assets/images/icons/home.png')} 
+                style={[styles.iconStyle, { tintColor: color }]}
+              />
+            )
+          }}
+        />
 
-      <Tab.Screen 
-        name="Citas" 
-        component={CitasScreen} 
-        options={{
-          tabBarIcon: ({ color }) => (
-            <Image 
-              source={require('../assets/images/icons/calendario.png')} 
-              style={[styles.iconStyle, { tintColor: color }]}
-            />
-          )
-        }}
-      />
-     
-      <Tab.Screen 
-        name="Agendar" 
-        component={ActionScreenPlaceholder} 
-        listeners={({ navigation }) => ({
-          tabPress: (e) => {
-            e.preventDefault();
-            alert('Aquí irían las acciones a agendar: citas, grooming, etc.');
-          },
-        })}
-        options={{
-          tabBarIcon: () => (
-            <View style={styles.centerButton}>
-              <Text style={styles.centerButtonText}>+</Text>
-            </View>
-          ),
-          tabBarLabel: () => null,
-        }}
-      />
+        <Tab.Screen 
+          name="Citas" 
+          component={CitasScreen} 
+          options={{
+            tabBarIcon: ({ color }) => (
+              <Image 
+                source={require('../assets/images/icons/calendario.png')} 
+                style={[styles.iconStyle, { tintColor: color }]}
+              />
+            )
+          }}
+        />
+        
+        <Tab.Screen 
+          name="Agendar" 
+          component={ActionScreenPlaceholder} 
+          options={{
+            tabBarLabel: () => null,
+            tabBarButton: () => (
+              <TouchableOpacity 
+                style={styles.centerButton} 
+                onPress={() => {
+                  console.log("¡Clic desde el botón central!");
+                  setModalVisible(true);
+                }}
+              >
+                <Image 
+                  source={require('../assets/images/icons/huellita.png')}
+                  style={styles.pawIconStyle}
+                />
+              </TouchableOpacity>
+            ),
+          }}
+        />
 
-      <Tab.Screen 
-        name="Pagos" 
-        component={PagosScreen} 
-        options={{
-          tabBarIcon: ({ color }) => (
-            <Image 
-              source={require('../assets/images/icons/recibo.png')} 
-              style={[styles.iconStyle, { tintColor: color }]}
-            />
-          )
-        }}
-      />
+        <Tab.Screen 
+          name="Pagos" 
+          component={PagosScreen} 
+          options={{
+            tabBarIcon: ({ color }) => (
+              <Image 
+                source={require('../assets/images/icons/recibo.png')} 
+                style={[styles.iconStyle, { tintColor: color }]}
+              />
+            )
+          }}
+        />
 
-      <Tab.Screen 
-        name="Perfil" 
-        component={PerfilScreen} 
-        options={{
-          tabBarIcon: ({ color }) => (
-            <Image 
-              source={require('../assets/images/icons/usuario.png')} 
-              style={[styles.iconStyle, { tintColor: color }]}
-            />
-          )
-        }}
+        <Tab.Screen 
+          name="Emergencia" 
+          component={PerfilScreen} 
+          options={{
+            tabBarIcon: ({ color }) => (
+              <Image 
+                source={require('../assets/images/icons/911.png')} 
+                style={[styles.iconStyle, { tintColor: color }]}
+              />
+            )
+          }}
+        />
+      </Tab.Navigator>
+
+      
+      <PetSelectModal 
+        visible={modalVisible} 
+        onClose={() => setModalVisible(false)} 
       />
-    </Tab.Navigator>
+    </View>
   );
 }
 
@@ -135,10 +149,15 @@ const styles = StyleSheet.create({
     top: -16,
     elevation: 5,
   },
-  centerButtonText: {
-    color: '#FFF',
-    fontSize: 32,
-    fontWeight: 'bold',
-    lineHeight: 34,
+  pawIconStyle: {
+    width: 28,
+    height: 28,
+    resizeMode: 'contain',
+    tintColor: LightAnimalitos.colors.background,
+  },
+  titleEmergency: {
+    fontFamily: LightAnimalitos.fonts.titles,
+    fontSize: 22,
+
   }
 });
